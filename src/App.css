@@ -34,11 +34,10 @@ h1 {
 .board {
   display: grid;
   grid-template-columns: repeat(9, 1fr);
-  gap: 0;
+  gap: 2px;
   width: 100%;
   aspect-ratio: 1;
-  background-color: #d8dce5;
-  border: 2px solid #252a34;
+  background-color: white;
 }
 
 .cell {
@@ -47,34 +46,9 @@ h1 {
   aspect-ratio: 1;
   background-color: #383838;
   color: white;
-  border: 0;
-  border-right: 1px solid #bfc4ce;
-  border-bottom: 1px solid #bfc4ce;
-  border-radius: 0;
+  border: 1px solid white;
   text-align: center;
-  font-size: clamp(14px, 4vw, 20px);
-  outline: none;
-}
-
-.cell:focus {
-  background-color: #4b5568;
-  box-shadow: inset 0 0 0 3px #7aa2ff;
-}
-
-.cell.box-left {
-  border-left: 2px solid #252a34;
-}
-
-.cell.box-top {
-  border-top: 2px solid #252a34;
-}
-
-.cell.box-right {
-  border-right: 2px solid #252a34;
-}
-
-.cell.box-bottom {
-  border-bottom: 2px solid #252a34;
+  font-size: 14px;
 }
 
 .buttons {
@@ -99,8 +73,7 @@ button:last-child {
 
 .cell.conflict {
   background-color: #ffcccc;
-  color: #991b1b;
-  box-shadow: inset 0 0 0 2px #dc2626;
+  border: 1px solid red;
 }
 
 .status {
