@@ -99,7 +99,7 @@ function App() {
   return (
     <main className="container">
       <h1>Sudoku Validator</h1>
-      <p className="instructions">Enter numbers 1–9 and validate the board.</p>
+      <p className="instructions">Enter numbers 1-9 and validate the board.</p>
 
       {message && (
         <p
