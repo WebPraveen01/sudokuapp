@@ -1,0 +1,88 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f4f6fb;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 360px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin: 0 0 5px;
+  color: #172033;
+  font-size: 28px;
+}
+
+p {
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 2px;
+  width: 100%;
+  aspect-ratio: 1;
+  background-color: white;
+}
+
+.cell {
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 1;
+  background-color: #383838;
+  color: white;
+  border: 1px solid white;
+  text-align: center;
+  font-size: 14px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2864f0;
+  color: white;
+  cursor: pointer;
+}
+
+button:last-child {
+  background-color: #ef4444;
+}
+.cell.conflict {
+  background-color: #ffcccc;
+  border: 1px solid red;
+}
+.message {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+}
+
+@media (max-width: 400px) {
+  .container {
+    width: calc(100% - 20px);
+  }
+}
